@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Propose Day 💍</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <div class="emoji">💍</div>
+  <h1 id="typing"></h1>
+
+  <div id="buttons" class="buttons">
+    <button id="yesBtn" onclick="yesClicked()">Yes 💖</button>
+    <button id="noBtn" onmouseover="moveNo()">Let me think 😳</button>
+  </div>
+
+  <p id="tease"></p>
+  <p id="result"></p>
+  <p id="shayari"></p>
+</div>
+
+<audio id="popSound">
+  <source src="pop.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="bgMusic" autoplay loop muted>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>

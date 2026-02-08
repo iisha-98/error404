@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 25px;
+  width: 90%;
+  max-width: 360px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  animation: pop 0.8s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.emoji {
+  font-size: 45px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+h1 {
+  color: #c9184a;
+  min-height: 60px;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+}
+
+#noBtn {
+  background: #ffd6e0;
+  color: #5a0f2e;
+}
+
+#result {
+  margin-top: 20px;
+  color: #5a0f2e;
+  font-weight: bold;
+}
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 18px;
+  animation: floatUp 4s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+#tease {
+  color: #7a1c3a;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.confetti {
+  position: fixed;
+  top: -10px;
+  font-size: 20px;
+  animation: fallConfetti 3s linear forwards;
+}
+
+@keyframes fallConfetti {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+#shayari {
+  margin-top: 15px;
+  color: #7a1c3a;
+  font-size: 15px;
+  line-height: 1.6;
+  animation: fadeIn 1.2s ease;
+}
+#shayari {
+  margin-top: 15px;
+  color: #7a1c3a;
+  font-size: 15px;
+  line-height: 1.7;
+  min-height: 50px;   /* typing ke time jump na ho */
+}
